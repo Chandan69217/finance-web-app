@@ -1,0 +1,49 @@
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+/* Label */
+.label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+/* Required asterisk */
+.required {
+    color: #e11d48;
+    font-weight: 500;
+}
+
+/* Input */
+.input {
+    max-width: 420px;
+    width: 100%;
+    font-size: 14px;
+    border-color: #2c6fb7;
+    padding: 0px 10px !important;
+    border-radius: 999px !important;
+    box-shadow: 0 0 0 1px rgba(44, 111, 183, 0.15) !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Focus */
+.input:focus {
+    outline: none;
+    border-color: #2c6fb7;
+    padding: 4px 10px;
+    border-radius: 999px;
+    box-shadow: 0 0 0 3px rgba(44, 111, 183, 0.2) !important;
+}
+
+/* Required + empty */
+.inputRequired {
+    border-color: #e11d48;
+}
+
+/* Optional hover */
+.input:hover {
+    border-color: #9ca3af !important;
+}

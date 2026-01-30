@@ -1,0 +1,120 @@
+.pageWrapper {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    background: #f4f6f8;
+    min-height: 100vh;
+}
+
+.letterCard {
+    background: #ffffff;
+    width: 100%;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.companyHeader {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.companyHeader h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.companyHeader p {
+    margin: 4px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Body */
+.congrats {
+    color: #1aa79c;
+    margin-bottom: 15px;
+}
+
+.userInfo {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.message {
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.sectionTitle {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.detailsGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 40px;
+    margin-top: 15px;
+}
+
+.detailRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+}
+
+.label {
+    font-weight: 600;
+}
+
+.value {
+    color: #333;
+}
+
+.note {
+    margin-top: 25px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Buttons */
+.actionButtons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    min-width: 160px;
+}
+
+.primary {
+    background: #2c6fb7;
+    color: white;
+}
+
+.secondary {
+    background: #2c6fb7;
+    color: white;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .detailsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .companyHeader h1 {
+        font-size: 17px;
+    }
+}

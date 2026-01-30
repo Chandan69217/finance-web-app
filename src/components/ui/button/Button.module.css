@@ -1,0 +1,24 @@
+.btn {
+    width: 100%;
+    padding: 12px;
+    max-width: 180px;
+    border-radius: 25px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.primary {
+    background: #2c6fb7;
+    color: white;
+}
+
+.secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
